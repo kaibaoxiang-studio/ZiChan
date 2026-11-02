@@ -1,6 +1,9 @@
 {
   "schema_version": 1,
   "cases": [
+    {"id": "MC-C", "input": "tests/material-clean-input.md", "assertions": "tests/material-reference-assertions.md", "rules": ["material-surface", "material-color", "usage-state", "delivery", "provenance", "scope"], "level": "text"},
+    {"id": "MC-H", "input": "tests/material-historical-input.md", "assertions": "tests/material-reference-assertions.md", "rules": ["material-surface", "material-color", "usage-state", "world-identity", "delivery", "provenance"], "level": "text"},
+    {"id": "MC-R", "input": "tests/reference-strategy-input.md", "assertions": "tests/material-reference-assertions.md", "rules": ["design-reference", "provenance"], "level": "text"},
     {"id": "DF-R", "input": "tests/detail-revision-chain-input.md", "assertions": "tests/detail-audit-assertions.md", "rules": ["detail-depth", "craft-detail", "local-change", "delivery", "usage-state", "provenance"], "level": "text"},
     {"id": "DF-P", "input": "tests/detail-flatlight-input.md", "assertions": "tests/detail-audit-assertions.md", "rules": ["detail-depth", "first-step-light", "delivery", "scope"], "level": "text"},
     {"id": "DF-W", "input": "tests/detail-other-culture-input.md", "assertions": "tests/detail-audit-assertions.md", "rules": ["detail-depth", "craft-detail", "world-identity", "delivery", "provenance"], "level": "text"},
