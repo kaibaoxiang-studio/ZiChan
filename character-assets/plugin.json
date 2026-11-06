@@ -1,15 +1,15 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "character-assets",
-  "version": "0.2.20",
-  "description": "人物总控自主设计，服饰参考转译与适度创新，多族裔角色明确表达；完整提示词维护同一文档，支持已有资产嵌图汇总",
+  "version": "0.2.21",
+  "description": "总控定位人物与视觉命题，原生领域子代理深化身份、身体与服饰；单方向同文档交付，支持既有资产嵌图汇总",
   "author": {
     "name": "开宝箱工作室"
   },
   "interface": {
     "displayName": "角色资产插件",
-    "shortDescription": "自主角色设计、服饰创意与多族裔方向，同文档交付",
-    "defaultPrompt": "使用 $character-assets 完成本次角色设计。原始剧本先自主设计，成熟稿保真接续；一个方向、一份文档，按当前委托交完整提示词。"
+    "shortDescription": "人物总控与原生领域设计，同一文档交付",
+    "defaultPrompt": "使用 $character-assets 完成本次角色设计。新创作由总控定人物命题与约束，原生领域子代理实际深化，主控整合一个方向写入同一文档；成熟稿保真接续。"
   },
   "extensions": {
     "com.openai": {

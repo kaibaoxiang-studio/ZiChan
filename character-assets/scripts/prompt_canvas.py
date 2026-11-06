@@ -101,7 +101,7 @@ def rendered_canvas_ratios(text):
     ratios = {parsed['aspect_ratio']} if parsed['status'] == 'explicit' else set()
     # Existing prompts also use N:M竖版 / N:M画幅 or start a paragraph with
     # N:M 单人头像. Those are presentation notation, not a ratio deep in prose.
-    for match in re.finditer(r'(' + _RATIO + r')\s*(?=画幅|画布|正方形|方形|竖版|横版)', text):
+    for match in re.finditer(r'(' + _RATIO + r')\s*(?=画幅|画布|正方形|方形|竖版|横版|竖幅|横幅)', text):
         ratios.add(canonical_ratio(match.group(1)))
     for match in re.finditer(r'^\s*(' + _RATIO + r')(?=\s|[。；,，;]|$)', text):
         tail = text[match.end():].lstrip()

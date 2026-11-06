@@ -180,7 +180,7 @@ def validate_entry(entry, inputs, morphology='human', asset_mode='individual'):
         return errors
     if stage in {'avatar', 'expression'}:
         errors.extend(_attire(text, stage, inputs))
-        if not (_has(text, r'完整头部|头部完整|完整头顶|头顶[^。；;\n]{0,8}(?:完整|入画)') and _has(text, r'双肩|两肩')):
+        if not (_has(text, r'完整头部|头部完整|完整头顶|头顶[^。；;\n]{0,8}(?:完整|入画)') and _has(text, r'双肩|两肩|两侧肩线')):
             errors.append('头像/表情正文须给完整头部和双肩的头肩取景')
     if stage == 'expression':
         sixteen = inputs.get('expression_grid') == 16

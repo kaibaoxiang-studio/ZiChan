@@ -78,7 +78,7 @@ class PromptDocumentRuntimeTest(unittest.TestCase):
         def run(skill, task, *args, **kwargs):
             observed.update(task)
             return self.envelope(), None
-        executor = Executor(ROOT)
+        executor = Executor(ROOT, agent_backend='appserver')
         executor.client = SimpleNamespace(run=run)
         task = {'artifact_dir': str(self.folder / 'attempt'), 'inputs': self.inputs}
         executor(self.capabilities['character-design'], task, {}, threading.Event(), None, None)

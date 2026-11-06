@@ -29,6 +29,14 @@ class PromptLayoutTest(unittest.TestCase):
         expression = AVATAR + '。3×3九宫格，从左到右逐行排列；每格中文标签标注：平静、愉悦、悲伤、愤怒、惊讶、疑惑、厌恶、恐惧、轻蔑。'
         self.assertEqual(self.check(expression, 'expression'), [])
 
+    def test_forward_trial_headshoulder_and_canvas_synonyms(self):
+        # A real native identity designer used these equivalent descriptions.
+        text = AVATAR.replace('画幅3:4竖版', '自然选角照，3:4竖幅').replace(
+            '完整头部和双肩入画', '完整头部、双耳与两侧肩线均入画')
+        self.assertEqual(self.check(text, 'avatar'), [])
+        self.assertTrue(self.check(text.replace('3:4', '1:1'), 'avatar'))
+        self.assertTrue(self.check(text.replace('完整头部、双耳与两侧肩线均入画', '裁切到单侧肩部'), 'avatar'))
+
     def test_metadata_or_four_panels_alone_never_substitute_for_geometry(self):
         value = {'stage': 'execution', 'text': '画幅9:16，四格基本符合，布局正确。',
                  'layout_ok': True, 'execution_layout': {'headless': True, 'upper_fraction': 1 / 3}}

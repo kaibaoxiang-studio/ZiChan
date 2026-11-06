@@ -368,8 +368,10 @@
         "network": false
       },
       "knowledge_refs": [
+        "references/background-baseline.md",
         "references/final-asset-table.md",
         "references/director-understanding.md",
+        "references/native-subagent-design.md",
         "references/prompt-document.md",
         "knowledge/index.md",
         "skills/character-costume-designer/SKILL.md",
@@ -920,6 +922,7 @@
       },
       "knowledge_refs": [
         "references/director-understanding.md",
+        "references/native-subagent-design.md",
         "references/design-detail-standard.md",
         "references/prompt-document.md",
         "references/specialist-contract.md",
@@ -1126,6 +1129,7 @@
       "knowledge_refs": [
         "references/costume-designer.md",
         "references/knowledge/character-costume-designer/costume-deep.md",
+        "references/native-subagent-design.md",
         "references/costume-component-design.md",
         "references/scene-styling-needs.md",
         "references/costume-wearable-zones.md",
@@ -1565,6 +1569,7 @@
         "network": false
       },
       "knowledge_refs": [
+        "references/background-baseline.md",
         "references/director-understanding.md",
         "references/prompt-document.md",
         "references/prompting.md",
@@ -2407,6 +2412,7 @@
       "knowledge_refs": [
         "references/group-ensemble.md",
         "references/differentiation-framework.md",
+        "references/native-subagent-design.md",
         "skills/character-face-design/SKILL.md",
         "skills/character-hair-design/SKILL.md",
         "skills/character-body-design/SKILL.md",
@@ -3409,6 +3415,7 @@
       "knowledge_refs": [
         "references/knowledge/character-face-design/original-face.md",
         "references/avatar-identity-granularity.md",
+        "references/native-subagent-design.md",
         "references/prompt-document.md",
         "references/specialist-contract.md"
       ],

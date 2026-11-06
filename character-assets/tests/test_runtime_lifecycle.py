@@ -174,7 +174,7 @@ class RuntimeLifecycleTest(unittest.TestCase):
             created.append(value)
             return value
         with mock.patch('harness_core.engine.AppServer', side_effect=factory):
-            engine = Engine(self.plugin, self.root / 'workspace')
+            engine = Engine(self.plugin, self.root / 'workspace', agent_backend='appserver')
             workflow = {'nodes': [{'id': 'design', 'capability': 'isolated', 'depends_on': [],
                                    'bindings': {'request': {'from': 'inputs.request'}}, 'retries': 0}]}
             run_id = engine.create(workflow, {'request': '人物设计🙂'})
