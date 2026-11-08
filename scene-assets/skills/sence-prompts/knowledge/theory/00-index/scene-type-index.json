@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "entry": "00-index/scene-type-index.md",
+  "scene_types": [
+    {"id":"residential-interior","label":"室内住宅","primary":"space-function-001","support":["circulation-001","environment-story-001","enclosure-privacy-001"]},
+    {"id":"commercial-space","label":"商业空间","primary":"space-function-001","support":["circulation-001","environment-story-001","visual-hierarchy-001"]},
+    {"id":"palace-power","label":"宫殿/权力空间","primary":"world-identity-001","support":["proportion-rhythm-001","enclosure-privacy-001","visual-hierarchy-001"]},
+    {"id":"ruins","label":"废墟/衰败空间","primary":"structure-logic-001","support":["aging-maintenance-001","environment-story-001","lighting-pass-001"]},
+    {"id":"urban-street","label":"城市街道","primary":"city-image-001","support":["space-function-001","rhythm-pattern-001","world-identity-001"]},
+    {"id":"natural-environment","label":"自然环境","primary":"terrain-continuity-001","support":["perspective-depth-001","fog-atmosphere-001","rain-reflection-001"]},
+    {"id":"ritual-space","label":"仪式空间","primary":"space-function-001","support":["metaphor-space-001","circulation-001","lighting-emotion-001"]},
+    {"id":"rainy-night","label":"雨夜/湿润场景","primary":"rain-reflection-001","support":["color-temperature-001","lighting-pass-001","material-response-001"]},
+    {"id":"game-level","label":"游戏关卡场景","primary":"readability-001","support":["player-guidance-001","interaction-point-001","level-pacing-001"]}
+  ]
+}

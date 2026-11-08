@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "sources": [
+    {"id":"book-visual-story","title":"The Visual Story","author":"Bruce Block","use_for":["视觉结构","空间与色彩对比","视觉动力"],"status":"source-summary-only"},
+    {"id":"book-art-and-visual-perception","title":"Art and Visual Perception","author":"Rudolf Arnheim","use_for":["图底关系","视觉动力","形状与平衡"],"status":"source-summary-only"},
+    {"id":"book-picture-this","title":"Picture This","author":"Molly Bang","use_for":["形状情绪","位置与尺度的心理暗示"],"status":"source-summary-only"},
+    {"id":"book-color-light","title":"Color and Light","author":"James Gurney","use_for":["色彩关系","光质","材质受光"],"status":"source-summary-only"},
+    {"id":"book-form-space-order","title":"Architecture: Form, Space, and Order","author":"Francis D. K. Ching","use_for":["空间尺度","围合","空间秩序"],"status":"source-summary-only"},
+    {"id":"book-image-city","title":"The Image of the City","author":"Kevin Lynch","use_for":["城市意象","路径","地标","区域"],"status":"source-summary-only"},
+    {"id":"book-production-design-screen","title":"Production Design for Screen","author":"Jane Barnwell","use_for":["影视美术","场景叙事","制作设计"],"status":"source-summary-only"},
+    {"id":"book-level-design","title":"Video Game Level Design","author":"Michael Salmond","use_for":["玩家动线","空间引导","关卡叙事"],"status":"source-summary-only"}
+  ],
+  "policy": "只保存自有摘要、术语和转化后的规则，不复制书籍长段落；理论不是项目事实、成图证据或固定模板。"
+}

@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const query=path.join(root,'scripts/query-theory.mjs');
+const run=args=>{const r=spawnSync(process.execPath,[query,...args],{encoding:'utf8'});assert.equal(r.status,0,r.stderr);return JSON.parse(r.stdout);};
+assert.equal(run(['--list-domains']).domains.length,28);
+assert.equal(run(['--query','光影 焦点']).results.some(x=>x.id==='lighting-emotion-001'),true);
+assert.equal(run(['--query','材质']).results.some(x=>x.id==='material-response-001'),true);
+assert.deepEqual(run(['--domain','space','--query','尺度']).results.map(x=>x.id),['scale-proportion-001']);
+assert.equal(run(['--id','environment-story-001','--read']).entry.id,'environment-story-001');
+assert.equal(run(['--query','不存在词XYZ']).returned,0);
+console.log(JSON.stringify({passed:true,checks:5}));

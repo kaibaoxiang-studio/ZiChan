@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "domains": {
+    "visual-language": {
+      "question": "画面如何组织注意力、稳定感和纵深？",
+      "outputs": ["主视觉焦点", "构图方向", "前中后景关系", "轮廓与背景差异"],
+      "cards": ["visual-hierarchy-001", "figure-ground-001", "composition-balance-001", "perspective-depth-001", "shape-emotion-001", "rhythm-pattern-001", "thumbnail-design-001", "proportion-rhythm-001"]
+    },
+    "color-light": {
+      "question": "光色如何表达时刻、材质和叙事重点？",
+      "outputs": ["主光命题", "亮暗层级", "色彩职责", "材质受光结果"],
+      "cards": ["color-relations-001", "lighting-emotion-001", "value-contrast-001", "material-response-001"]
+    },
+    "space": {
+      "question": "空间是否有可信的尺度、功能和可见路径？",
+      "outputs": ["围合关系", "入口与通路", "人尺度参照", "机位可见纵深"],
+      "cards": ["perspective-depth-001", "scale-proportion-001", "structure-logic-001", "circulation-001", "city-image-001", "enclosure-privacy-001", "terrain-continuity-001"]
+    },
+    "narrative": {
+      "question": "场景如何让身份、使用者和事件状态变得可见？",
+      "outputs": ["场所身份证据", "证据物组合", "使用与维护痕迹", "世界观构件语言"],
+      "cards": ["environment-story-001", "world-identity-001", "space-function-001", "emotional-space-001", "material-response-001", "aging-maintenance-001", "metaphor-space-001"]
+    }
+  },
+  "selection_rules": [
+    "先选一个主问题，再选一张主卡片。",
+    "辅助卡片用于检查副作用，不用于堆叠风格形容词。",
+    "同一场景的卡片组合必须能对应到正文中的具体字段。",
+    "没有可见落点的理论不进入最终提示词。"
+  ]
+}

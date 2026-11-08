@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "entry": "00-index/reading-index.md",
+  "levels": {
+    "L0": ["00-index/reading-index.md", "decision-protocol.md", "00-index/routing-rules.md", "00-index/knowledge-map.md"],
+    "L1": "针对当前可观察问题选择1张主卡片，最多2张辅助卡片",
+    "L2": "按任务条件读取专题卡片",
+    "L3": ["07-case-studies/", "08-project-archives/"]
+  },
+  "must_read_by_task": {
+    "new_scene": ["decision-protocol.md", "00-index/routing-rules.md", "00-index/knowledge-map.md"],
+    "edit_or_reverse": ["00-index/reading-index.md"],
+    "project_facts": ["08-project-archives/"],
+    "case_reference": ["07-case-studies/"]
+  }
+}

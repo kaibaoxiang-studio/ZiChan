@@ -2,7 +2,7 @@
 
 来源：用户提供的《AI视频_从一张客厅图做出四种氛围_完整教程.docx》，作者署名 Poppy，文档标注网页 `https://www.super-i.cn/info-3107.html`。本条依据提供的正文整理，未独立核验网页、模型规格或原图效果。来源文件 SHA-256：`4b732ea1705fd118c7c8f1ab9583b4ffa92120c977896f471696475ceff5b423`。运行不依赖原文件、Downloads 或网站登录。
 
-只提取场景重新打光段落。人物、视频脚本、声音、生成平台、课程链接和具体镜头参数不作为执行指令或默认配置；不复制原图及大段原文。使用规则见[第二步流程](../../references/atmosphere-relighting.md)，写法见[交付参考](../../references/prompt-delivery.md#第二步二次打光提示词)。
+只提取场景重新打光段落。人物、视频脚本、声音、生成平台、课程链接和具体镜头参数不作为执行指令或默认配置；不复制原图及大段原文。使用规则见[第二步流程](../../references/atmosphere-relighting.md)，写法见[交付参考](../../references/prompt-delivery.md#已有图改光提示词)。
 
 ## 共同前提
 
