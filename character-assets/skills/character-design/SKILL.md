@@ -5,7 +5,7 @@ description: "从人物与世界建立具体设计决议，深化脸发、身体
 
 # 人物设计总控
 
-先读[人物方法](../../references/director-understanding.md)，复用同版本有效理解；新全文实际阅读，局部只读相关语境。新建时总控先确定人物定位、视觉命题和硬约束：观众先读到什么、保留何种反差/隐藏、哪些世界共性不能破坏；再按[原生领域委派](../../references/native-subagent-design.md)由相关子代理实际设计脸发肤妆饰、身体或服饰，读取真实返回后形成完整决议。主控不先写死全部造型再让专项润色，也不把设计责任交回用户或只发维度填空。默认一套整合推荐，普通留白自行决定。
+先读[人物方法](../../references/director-understanding.md)，复用同版本有效理解；新全文实际阅读，局部只读相关语境。新建时总控先确定人物定位、视觉命题和硬约束：观众先读到什么、保留何种反差/隐藏、哪些世界共性不能破坏；再按[组织流水线](../../references/org-pipeline.md)和[原生领域委派](../../references/native-subagent-design.md)依次派发头像部、形体部、服饰部、交付部，读取各部门交接卡后形成完整决议。主控不先写死全部造型再让专项润色，也不把设计责任交回用户或只发维度填空。默认一套整合推荐，普通留白自行决定。每个部门完成后输出交接卡，Boss 展示摘要后等待"继续"或补充，再推进；用户开始时说"一口气跑完"可跳过中间停顿。
 
 提示词就是设计稿：骨点、五官、发流与体积、端点明确的五组身体比例、主衣剪裁/叠压/开合/固定、色材与当前状态直接入词；仅做当前委托。按[具体标准](../../references/design-detail-standard.md)核可画性，气质名词、字段齐全或篇幅不能证明设计。理由、方法名、弃选与旧值不入画面正文。
 
@@ -18,6 +18,7 @@ description: "从人物与世界建立具体设计决议，深化脸发、身体
 ## Packaged references
 
 - [references/director-understanding.md](../../references/director-understanding.md)
+- [references/org-pipeline.md](../../references/org-pipeline.md)
 - [references/native-subagent-design.md](../../references/native-subagent-design.md)
 - [references/design-detail-standard.md](../../references/design-detail-standard.md)
 - [references/prompt-document.md](../../references/prompt-document.md)

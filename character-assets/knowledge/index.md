@@ -1,6 +1,15 @@
-# 角色资产知识检索 v0.2.20
+# 角色资产知识检索 v0.3.0
 
 先理解本次人物与交付，再选相关方法；本索引是检索目录，不是必读清单。现有58份锁定知识快照保留原文与来源。人物事实、用户明确选择和已批准边界优先；来源中的个案、固定件数、性别阶层配搭及比例公式不自动成为通用要求。
+
+**v0.3.0 部门化结构**：完整角色设计按[组织流水线](../references/org-pipeline.md)分四部门依次执行，每个部门只加载本部门相关方法与知识，不全库扫描。各部门对应知识路径：
+
+| 部门 | 对应知识目录 |
+| --- | --- |
+| 头像部（P1-P4） | `character-face-design/`、`character-hair-design/`、`character-skin-design/`、`character-face-decoration-design/`、`character-face-signature-design/`、`character-feature-focus/` |
+| 形体部 | `character-body-design/` |
+| 服饰部（C1-C3） | `character-costume-designer/`、`character-costume-style-design/`、`character-costume-cut-design/`、`character-costume-material-design/`、`character-costume-color-design/`、`character-costume-accessory-design/`、`character-world-appearance-design/` |
+| 交付部 | `character-image-prompt/` |
 
 | 当前问题 | 先用的方法／Skill | 按需知识 |
 | --- | --- | --- |
