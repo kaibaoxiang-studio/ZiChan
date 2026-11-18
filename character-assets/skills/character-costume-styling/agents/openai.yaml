@@ -1,0 +1,6 @@
+interface:
+  display_name: 服饰风格定调
+  short_description: 服饰风格定调：从人物性格与故事推导整体造型基调，输出风格锚定卡供后续款式/材质/配饰展开
+  default_prompt: Use $character-costume-styling to complete the requested task.
+policy:
+  allow_implicit_invocation: false

@@ -14,12 +14,13 @@ character-assets（Boss）
 ├── 形体部              由 character-body-design 负责
 │   └── character-body-design（比例体态，兼任部门负责人）
 ├── 服饰部              由 character-costume-designer 负责
-│   ├── character-world-appearance-design（世界条件，服饰阶段前调用）
-│   ├── character-costume-style-design（款式廓形）
-│   ├── character-costume-cut-design（剪裁）
-│   ├── character-costume-material-design（材质）
-│   ├── character-costume-color-design（配色固有色）
-│   └── character-costume-accessory-design（饰品道具）
+│   ├── character-costume-styling（C0 风格定调，前置步骤）
+│   ├── character-world-appearance-design（世界条件，C0/C1 阶段前调用）
+│   ├── character-costume-style-design（C1 款式廓形）
+│   ├── character-costume-cut-design（C1 剪裁）
+│   ├── character-costume-material-design（C2 材质）
+│   ├── character-costume-color-design（C2 配色固有色）
+│   └── character-costume-accessory-design（C3 饰品道具）
 └── 交付部              由 character-image-prompt 负责
     ├── character-image-prompt（提示词汇编，兼任部门负责人）
     ├── character-image-review（审图，按需）
@@ -42,17 +43,39 @@ character-assets（Boss）
 - `character-body-design` — 五组比例与体态（依赖头像交接卡锁定身份基准）
 - 整合为**形体交接卡**，输出 full_body 阶段提示词片段
 
-### 服饰部（三步串行）
+### 服饰部（C0→C1→C2→C3 四步串行）
+**步骤 C0 风格定调**：由 `character-costume-styling` 主控
+- 从人物性格、故事背景、头像主锚点、形体特征推导整体造型风格基调
+- 读取18种影视化风格库（美式学院/西海岸/日系森系/韩系极简/欧美街头/复古vintage/工业机能/波西米亚/朋克哥特/运动休闲等）
+- 产出：风格定调卡（风格基调+设计语言+美学锚点+记忆点物件方向）
+- 格式：文字方案，不生成提示词
+
 **步骤 C1 剪影计划**：由 `character-costume-designer` 主控，联合 `character-world-appearance-design`（世界条件）、`character-costume-style-design`（款式）、`character-costume-cut-design`（剪裁）
+- 读取 C0 风格定调卡，按八板块展开：
+  1. 上装分层（外套/主上衣/内搭）
+  2. 下装（裤/裙类型、长度、廓形、腰带）
+  3. 鞋袜（鞋类型、鞋帮高度、袜子）
+  4. 颈部配饰（项链/Choker/围巾存在性）
+  5. 其他配饰（耳环/手部/发饰存在性）
+  6. 整体廓形（H/A/X/oversize/修身）
+  7. 层次感检查（颈/腕/腰/腿至少两处有点缀）
+  8. 避坑检查（不用"普通"替代风格）
 - 产出：服饰元素决策列表（主衣类型、各件是否存在、外形轮廓、版型），无材质、无固有色
 - 格式：设计方案文字（不生成提示词）
 
 **步骤 C2 材质与固有色**：联合 `character-costume-material-design` + `character-costume-color-design`
 - 依赖 C1 完成的服饰元素决策
+- 三个子板块：
+  1. 材质具体化（棉/羊毛/牛仔/皮革/丝绸/呢料，不写"混纺"）
+  2. 面料处理（印花/刺绣/LOGO/磨旧/破洞/补丁）
+  3. 固有色分配（主色+辅色+点缀色，色彩关系）
 - 产出：每件服饰的材质描述与固有色赋予
 
 **步骤 C3 饰品与修饰**：`character-costume-accessory-design`
 - 依赖 C1+C2 完成
+- 记忆点物件完整设计：直径/图案/材质/做旧程度/穿绳方式/故事锚定
+- 其他配饰深化：耳环/手链/手表/发饰/腰带/胸针
+- 层次感最终验收：颈/腕/腰/腿至少两处，视觉重点≤3个
 - 产出：腰带、腕饰、背包、腿饰、小道具、挂件等穿戴决策
 - 整合为**服饰交接卡**，输出 execution 阶段提示词片段
 
