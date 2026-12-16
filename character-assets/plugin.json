@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "character-assets",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "总控按部门流水线（头像→形体→服饰→交付）派发子代理，交接卡防信息漂移；单方向同文档交付，支持既有资产嵌图汇总",
   "author": {
     "name": "开宝箱工作室"
